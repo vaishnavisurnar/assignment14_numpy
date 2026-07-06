@@ -1,0 +1,881 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Assignment 14 NumPy Project File</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 16mm 14mm;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      color: #172033;
+      font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+      font-size: 14px;
+      line-height: 1.5;
+      margin: 0;
+      background: #f5f7fb;
+    }
+    .cover {
+      background: #ffffff;
+      border: 1px solid #d8e0eb;
+      border-radius: 12px;
+      box-shadow: 0 10px 28px rgba(31, 42, 68, 0.10);
+      margin: 0 0 18px;
+      min-height: 250mm;
+      overflow: hidden;
+      page-break-after: always;
+      position: relative;
+    }
+    .cover::before {
+      background: linear-gradient(135deg, #1f3a5f 0%, #24736c 43%, #d99a2b 76%, #b7355c 100%);
+      content: "";
+      display: block;
+      height: 118px;
+      width: 100%;
+    }
+    .cover-content {
+      padding: 26px 32px 34px;
+    }
+    .eyebrow {
+      color: #24736c;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 1.4px;
+      margin: 0 0 10px;
+      text-transform: uppercase;
+    }
+    .student-card {
+      background: linear-gradient(135deg, #fff7e6 0%, #eef9f7 48%, #f8edf3 100%);
+      border: 1px solid #e3d3b5;
+      border-radius: 14px;
+      box-shadow: 0 10px 24px rgba(31, 42, 68, 0.10);
+      margin: 18px 0 22px;
+      padding: 20px 22px;
+      position: relative;
+    }
+    .student-card::before {
+      background: #d99a2b;
+      border-radius: 999px;
+      content: "";
+      height: 62px;
+      position: absolute;
+      right: 24px;
+      top: 18px;
+      width: 8px;
+    }
+    .student-label {
+      color: #b7355c;
+      display: block;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1.1px;
+      text-transform: uppercase;
+    }
+    .student-name {
+      color: #16233d;
+      display: block;
+      font-size: 28px;
+      font-weight: 900;
+      line-height: 1.12;
+      margin-top: 5px;
+    }
+    .student-subtitle {
+      color: #40506b;
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+      margin-top: 8px;
+    }
+    h1 {
+      color: #16233d;
+      font-size: 34px;
+      font-weight: 800;
+      line-height: 1.12;
+      margin: 0 0 18px;
+    }
+    h2 {
+      color: #16233d;
+      font-size: 20px;
+      font-weight: 800;
+      line-height: 1.2;
+      margin: 0;
+    }
+    h3 {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      margin: 0;
+      text-transform: uppercase;
+    }
+    .details-grid {
+      border: 1px solid #d8e0eb;
+      border-radius: 10px;
+      margin-top: 24px;
+      overflow: hidden;
+    }
+    .detail-row {
+      display: grid;
+      grid-template-columns: 135px 1fr;
+    }
+    .detail-row + .detail-row {
+      border-top: 1px solid #d8e0eb;
+    }
+    .detail-label {
+      background: #eef4f7;
+      color: #40506b;
+      font-size: 13px;
+      font-weight: 800;
+      padding: 12px 14px;
+    }
+    .detail-value {
+      background: #ffffff;
+      color: #172033;
+      font-size: 14px;
+      font-weight: 700;
+      padding: 12px 14px;
+    }
+    .detail-row:nth-child(1) .detail-label {
+      background: #eaf1ff;
+      color: #1f3a5f;
+    }
+    .detail-row:nth-child(2) .detail-label {
+      background: #fff3d8;
+      color: #8a5d13;
+    }
+    .detail-row:nth-child(3) .detail-label {
+      background: #e9f8f5;
+      color: #24736c;
+    }
+    .detail-row:nth-child(4) .detail-label {
+      background: #f8edf3;
+      color: #b7355c;
+    }
+    .detail-row:nth-child(5) .detail-label {
+      background: #edf4ff;
+      color: #315487;
+    }
+    .summary-strip {
+      align-items: center;
+      background: #16233d;
+      border-radius: 10px;
+      color: #ffffff;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      margin-top: 28px;
+      overflow: hidden;
+    }
+    .summary-item {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 16px;
+    }
+    .summary-label {
+      color: #a8d6d0;
+      display: block;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+    }
+    .summary-value {
+      display: block;
+      font-size: 16px;
+      font-weight: 800;
+      margin-top: 5px;
+    }
+    .question {
+      background: #ffffff;
+      border: 1px solid #d8e0eb;
+      border-radius: 10px;
+      box-shadow: 0 8px 22px rgba(31, 42, 68, 0.08);
+      margin-bottom: 18px;
+      overflow: hidden;
+      padding: 18px;
+    }
+    .question {
+      break-before: page;
+      page-break-before: always;
+    }
+    .question-heading {
+      align-items: center;
+      border-bottom: 2px solid #e6edf5;
+      display: flex;
+      gap: 10px;
+      margin: 0 0 14px;
+      padding-bottom: 12px;
+    }
+    .question-mark {
+      align-items: center;
+      background: #24736c;
+      border-radius: 50%;
+      color: #ffffff;
+      display: inline-flex;
+      flex: 0 0 28px;
+      font-size: 17px;
+      font-weight: 800;
+      height: 28px;
+      justify-content: center;
+      width: 28px;
+    }
+    .answer-block,
+    .output-block {
+      border-radius: 8px;
+      margin-top: 12px;
+      overflow: hidden;
+    }
+    .answer-block h3,
+    .output-block h3 {
+      color: #ffffff;
+      padding: 8px 12px;
+    }
+    .answer-block h3 {
+      background: #1f3a5f;
+    }
+    .output-block h3 {
+      background: #24736c;
+    }
+    a {
+      color: #1f5f9f;
+      text-decoration: none;
+    }
+    pre {
+      background: #f8fafc;
+      border: 1px solid #d8e0eb;
+      border-top: 0;
+      color: #111827;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 10.4px;
+      line-height: 1.48;
+      margin: 0;
+      overflow-wrap: break-word;
+      padding: 12px;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+    .output-block pre {
+      background: #fbfdfc;
+    }
+  </style>
+</head>
+<body>
+  <header class="cover">
+    <div class="cover-content">
+      <p class="eyebrow">AIML Assignment Submission</p>
+      <h1>Assignment 14 NumPy</h1>
+      <div class="student-card">
+        <span class="student-label">Submitted By</span>
+        <span class="student-name">Vaishnavi Dnyanoba Surnar</span>
+        <span class="student-subtitle">AI/ML | Zeal College Of Polytechnic Pune</span>
+      </div>
+      <div class="details-grid">
+        <div class="detail-row">
+          <div class="detail-label">Project</div>
+          <div class="detail-value">Assignment 14 NumPy</div>
+        </div>
+        <div class="detail-row">
+          <div class="detail-label">Name</div>
+          <div class="detail-value">Vaishnavi Dnyanoba Surnar</div>
+        </div>
+        <div class="detail-row">
+          <div class="detail-label">GitHub Link</div>
+          <div class="detail-value"><a href="https://github.com/vaishnavisurnar/assignment14_numpy">https://github.com/vaishnavisurnar/assignment14_numpy</a></div>
+        </div>
+        <div class="detail-row">
+          <div class="detail-label">Domain</div>
+          <div class="detail-value">AI/ML</div>
+        </div>
+        <div class="detail-row">
+          <div class="detail-label">College Name</div>
+          <div class="detail-value">Zeal College Of Polytechnic Pune</div>
+        </div>
+      </div>
+      <div class="summary-strip">
+        <div class="summary-item">
+          <span class="summary-label">Session</span>
+          <span class="summary-value">14</span>
+        </div>
+        <div class="summary-item">
+          <span class="summary-label">Topic</span>
+          <span class="summary-value">NumPy</span>
+        </div>
+        <div class="summary-item">
+          <span class="summary-label">Questions</span>
+          <span class="summary-value">10</span>
+        </div>
+      </div>
+    </div>
+  </header>
+  
+            <article class="question">
+              <div class="question-heading">
+                <span class="question-mark">#</span>
+                <h2>Q1. Array Properties</h2>
+              </div>
+              <section class="answer-block">
+                <h3>Answer Code</h3>
+                <pre>&quot;&quot;&quot;Q1. Array properties.&quot;&quot;&quot;
+
+import numpy as np
+
+
+np.random.seed(14)
+
+arr = np.random.randint(10, 101, size=(5, 6))
+
+print(&quot;2D Array:&quot;)
+print(arr)
+print(&quot;\nShape of the array:&quot;, arr.shape)
+print(&quot;Total number of elements:&quot;, arr.size)
+print(&quot;Data type:&quot;, arr.dtype)</pre>
+              </section>
+              <section class="output-block">
+                <h3>Output</h3>
+                <pre>2D Array:
+[[98 22 32 81 38 20]
+ [90 71 36 35 97 42]
+ [14 87 20 20 10 96]
+ [94 15 47 51 77 89]
+ [78 87 55 27 10 41]]
+
+Shape of the array: (5, 6)
+Total number of elements: 30
+Data type: int32</pre>
+              </section>
+            </article>
+            
+            <article class="question">
+              <div class="question-heading">
+                <span class="question-mark">#</span>
+                <h2>Q2. Statistical Methods - Basic</h2>
+              </div>
+              <section class="answer-block">
+                <h3>Answer Code</h3>
+                <pre>&quot;&quot;&quot;Q2. Basic statistical methods.&quot;&quot;&quot;
+
+import numpy as np
+
+
+np.random.seed(14)
+
+arr = np.random.randint(1, 51, size=20)
+
+print(&quot;1D Array:&quot;)
+print(arr)
+print(&quot;\nMinimum value:&quot;, arr.min())
+print(&quot;Index of minimum value:&quot;, arr.argmin())
+print(&quot;Maximum value:&quot;, arr.max())
+print(&quot;Index of maximum value:&quot;, arr.argmax())
+print(&quot;Sum of all elements:&quot;, arr.sum())
+print(&quot;Mean:&quot;, arr.mean())
+print(&quot;Standard Deviation:&quot;, arr.std())</pre>
+              </section>
+              <section class="output-block">
+                <h3>Output</h3>
+                <pre>1D Array:
+[44 25 13 23  8 39 43 29 11 17 41 46 27 26 24 44 33  5 14 11]
+
+Minimum value: 5
+Index of minimum value: 17
+Maximum value: 46
+Index of maximum value: 11
+Sum of all elements: 523
+Mean: 26.15
+Standard Deviation: 13.062446172137896</pre>
+              </section>
+            </article>
+            
+            <article class="question">
+              <div class="question-heading">
+                <span class="question-mark">#</span>
+                <h2>Q3. Statistical Methods on 2D Array</h2>
+              </div>
+              <section class="answer-block">
+                <h3>Answer Code</h3>
+                <pre>&quot;&quot;&quot;Q3. Statistical methods on a 2D array.&quot;&quot;&quot;
+
+import numpy as np
+
+
+np.random.seed(14)
+
+matrix = np.random.randint(20, 81, size=(4, 5))
+
+print(&quot;4x5 Matrix:&quot;)
+print(matrix)
+print(&quot;\nMinimum value:&quot;, matrix.min())
+print(&quot;Maximum value:&quot;, matrix.max())
+print(&quot;Sum of all elements:&quot;, matrix.sum())
+print(&quot;Mean:&quot;, matrix.mean())
+print(&quot;Standard Deviation:&quot;, matrix.std())
+print(&quot;\nSum of each row:&quot;, matrix.sum(axis=1))
+print(&quot;Sum of each column:&quot;, matrix.sum(axis=0))</pre>
+              </section>
+              <section class="output-block">
+                <h3>Output</h3>
+                <pre>4x5 Matrix:
+[[63 44 32 42 27]
+ [77 58 62 48 30]
+ [36 60 65 46 45]
+ [43 74 63 52 75]]
+
+Minimum value: 27
+Maximum value: 77
+Sum of all elements: 1042
+Mean: 52.1
+Standard Deviation: 14.764484413619055
+
+Sum of each row: [208 275 252 307]
+Sum of each column: [219 236 222 188 177]</pre>
+              </section>
+            </article>
+            
+            <article class="question">
+              <div class="question-heading">
+                <span class="question-mark">#</span>
+                <h2>Q4. Reshape</h2>
+              </div>
+              <section class="answer-block">
+                <h3>Answer Code</h3>
+                <pre>&quot;&quot;&quot;Q4. Reshape arrays.&quot;&quot;&quot;
+
+import numpy as np
+
+
+arr = np.arange(1, 25)
+
+reshape_4x6 = arr.reshape(4, 6)
+reshape_3x8 = arr.reshape(3, 8)
+reshape_2x3x4 = arr.reshape(2, 3, 4)
+
+print(&quot;Original 1D Array:&quot;)
+print(arr)
+print(&quot;Shape:&quot;, arr.shape)
+
+print(&quot;\nReshaped into 4x6:&quot;)
+print(reshape_4x6)
+print(&quot;Shape:&quot;, reshape_4x6.shape)
+
+print(&quot;\nReshaped into 3x8:&quot;)
+print(reshape_3x8)
+print(&quot;Shape:&quot;, reshape_3x8.shape)
+
+print(&quot;\nReshaped into 2x3x4:&quot;)
+print(reshape_2x3x4)
+print(&quot;Shape:&quot;, reshape_2x3x4.shape)</pre>
+              </section>
+              <section class="output-block">
+                <h3>Output</h3>
+                <pre>Original 1D Array:
+[ 1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24]
+Shape: (24,)
+
+Reshaped into 4x6:
+[[ 1  2  3  4  5  6]
+ [ 7  8  9 10 11 12]
+ [13 14 15 16 17 18]
+ [19 20 21 22 23 24]]
+Shape: (4, 6)
+
+Reshaped into 3x8:
+[[ 1  2  3  4  5  6  7  8]
+ [ 9 10 11 12 13 14 15 16]
+ [17 18 19 20 21 22 23 24]]
+Shape: (3, 8)
+
+Reshaped into 2x3x4:
+[[[ 1  2  3  4]
+  [ 5  6  7  8]
+  [ 9 10 11 12]]
+
+ [[13 14 15 16]
+  [17 18 19 20]
+  [21 22 23 24]]]
+Shape: (2, 3, 4)</pre>
+              </section>
+            </article>
+            
+            <article class="question">
+              <div class="question-heading">
+                <span class="question-mark">#</span>
+                <h2>Q5. NumPy Indexing - 1D and 2D</h2>
+              </div>
+              <section class="answer-block">
+                <h3>Answer Code</h3>
+                <pre>&quot;&quot;&quot;Q5. NumPy indexing in 1D and 2D arrays.&quot;&quot;&quot;
+
+import numpy as np
+
+
+arr = np.array(
+    [
+        [10, 20, 30, 40],
+        [50, 60, 70, 80],
+        [90, 100, 110, 120],
+    ]
+)
+
+first_row = arr[0, :]
+last_column = arr[:, -1]
+center_submatrix = arr[:2, 1:3]
+even_numbers = arr[arr % 2 == 0]
+
+print(&quot;Array:&quot;)
+print(arr)
+print(&quot;\nFirst row:&quot;)
+print(first_row)
+print(&quot;\nLast column:&quot;)
+print(last_column)
+print(&quot;\nCenter 2x2 submatrix:&quot;)
+print(center_submatrix)
+print(&quot;\nEven numbers using boolean indexing:&quot;)
+print(even_numbers)</pre>
+              </section>
+              <section class="output-block">
+                <h3>Output</h3>
+                <pre>Array:
+[[ 10  20  30  40]
+ [ 50  60  70  80]
+ [ 90 100 110 120]]
+
+First row:
+[10 20 30 40]
+
+Last column:
+[ 40  80 120]
+
+Center 2x2 submatrix:
+[[20 30]
+ [60 70]]
+
+Even numbers using boolean indexing:
+[ 10  20  30  40  50  60  70  80  90 100 110 120]</pre>
+              </section>
+            </article>
+            
+            <article class="question">
+              <div class="question-heading">
+                <span class="question-mark">#</span>
+                <h2>Q6. Advanced Indexing</h2>
+              </div>
+              <section class="answer-block">
+                <h3>Answer Code</h3>
+                <pre>&quot;&quot;&quot;Q6. Advanced indexing.&quot;&quot;&quot;
+
+import numpy as np
+
+
+np.random.seed(14)
+
+matrix = np.random.randint(1, 101, size=(5, 5))
+
+print(&quot;Original 5x5 Matrix:&quot;)
+print(matrix)
+
+print(&quot;\nDiagonal elements:&quot;)
+print(np.diag(matrix))
+
+print(&quot;\nElements greater than 50:&quot;)
+print(matrix[matrix &gt; 50])
+
+matrix[matrix &lt; 30] = 0
+
+print(&quot;\nModified array after replacing elements less than 30 with 0:&quot;)
+print(matrix)</pre>
+              </section>
+              <section class="output-block">
+                <h3>Output</h3>
+                <pre>Original 5x5 Matrix:
+[[89 13 23 72 29]
+ [11 81 62 27 26]
+ [88 33  5 78 11]
+ [11  1 87 85  6]
+ [38 42 68 80 69]]
+
+Diagonal elements:
+[89 81  5 85 69]
+
+Elements greater than 50:
+[89 72 81 62 88 78 87 85 68 80 69]
+
+Modified array after replacing elements less than 30 with 0:
+[[89  0  0 72  0]
+ [ 0 81 62  0  0]
+ [88 33  0 78  0]
+ [ 0  0 87 85  0]
+ [38 42 68 80 69]]</pre>
+              </section>
+            </article>
+            
+            <article class="question">
+              <div class="question-heading">
+                <span class="question-mark">#</span>
+                <h2>Q7. Arithmetic Operations</h2>
+              </div>
+              <section class="answer-block">
+                <h3>Answer Code</h3>
+                <pre>&quot;&quot;&quot;Q7. Arithmetic operations.&quot;&quot;&quot;
+
+import numpy as np
+
+
+a = np.array([10, 20, 30, 40])
+b = np.array([1, 2, 3, 4])
+
+print(&quot;Array a:&quot;, a)
+print(&quot;Array b:&quot;, b)
+print(&quot;\nAddition:&quot;, a + b)
+print(&quot;Subtraction:&quot;, a - b)
+print(&quot;Multiplication:&quot;, a * b)
+print(&quot;Division:&quot;, a / b)
+print(&quot;Element-wise power:&quot;, a**b)
+print(&quot;Modulo operation:&quot;, a % b)</pre>
+              </section>
+              <section class="output-block">
+                <h3>Output</h3>
+                <pre>Array a: [10 20 30 40]
+Array b: [1 2 3 4]
+
+Addition: [11 22 33 44]
+Subtraction: [ 9 18 27 36]
+Multiplication: [ 10  40  90 160]
+Division: [10. 10. 10. 10.]
+Element-wise power: [     10     400   27000 2560000]
+Modulo operation: [0 0 0 0]</pre>
+              </section>
+            </article>
+            
+            <article class="question">
+              <div class="question-heading">
+                <span class="question-mark">#</span>
+                <h2>Q8. Matrix Multiplication</h2>
+              </div>
+              <section class="answer-block">
+                <h3>Answer Code</h3>
+                <pre>&quot;&quot;&quot;Q8. Matrix multiplication.&quot;&quot;&quot;
+
+import numpy as np
+
+
+A = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])
+B = np.array([[9, 8, 7], [6, 5, 4], [3, 2, 1]])
+
+element_wise = A * B
+matrix_product = A @ B
+
+print(&quot;Matrix A:&quot;)
+print(A)
+print(&quot;\nMatrix B:&quot;)
+print(B)
+
+# Element-wise multiplication multiplies values at matching positions.
+print(&quot;\nElement-wise multiplication:&quot;)
+print(element_wise)
+
+# Matrix multiplication uses row-by-column dot products.
+print(&quot;\nMatrix multiplication:&quot;)
+print(matrix_product)</pre>
+              </section>
+              <section class="output-block">
+                <h3>Output</h3>
+                <pre>Matrix A:
+[[1 2 3]
+ [4 5 6]
+ [7 8 9]]
+
+Matrix B:
+[[9 8 7]
+ [6 5 4]
+ [3 2 1]]
+
+Element-wise multiplication:
+[[ 9 16 21]
+ [24 25 24]
+ [21 16  9]]
+
+Matrix multiplication:
+[[ 30  24  18]
+ [ 84  69  54]
+ [138 114  90]]</pre>
+              </section>
+            </article>
+            
+            <article class="question">
+              <div class="question-heading">
+                <span class="question-mark">#</span>
+                <h2>Q9. Combined - Properties + Operations + Indexing</h2>
+              </div>
+              <section class="answer-block">
+                <h3>Answer Code</h3>
+                <pre>&quot;&quot;&quot;Q9. Combined properties, operations, and indexing.&quot;&quot;&quot;
+
+import numpy as np
+
+
+np.random.seed(14)
+
+matrix = np.random.randn(6, 6)
+
+print(&quot;Original 6x6 Matrix:&quot;)
+print(np.round(matrix, 3))
+print(&quot;\nShape:&quot;, matrix.shape)
+print(&quot;Size:&quot;, matrix.size)
+print(&quot;Data type:&quot;, matrix.dtype)
+
+max_index = np.unravel_index(np.argmax(matrix), matrix.shape)
+min_index = np.unravel_index(np.argmin(matrix), matrix.shape)
+
+print(&quot;\nIndex of maximum value:&quot;, max_index)
+print(&quot;Maximum value:&quot;, matrix[max_index])
+print(&quot;Index of minimum value:&quot;, min_index)
+print(&quot;Minimum value:&quot;, matrix[min_index])
+
+top_left = matrix[:3, :3]
+print(&quot;\nTop-left 3x3 submatrix:&quot;)
+print(np.round(top_left, 3))
+
+matrix[matrix &lt; 0] = np.abs(matrix[matrix &lt; 0])
+
+print(&quot;\nModified matrix after replacing negative numbers with absolute values:&quot;)
+print(np.round(matrix, 3))
+print(&quot;\nMean of modified matrix:&quot;, matrix.mean())</pre>
+              </section>
+              <section class="output-block">
+                <h3>Output</h3>
+                <pre>Original 6x6 Matrix:
+[[ 1.551  0.079  0.174 -0.072 -2.004  0.145]
+ [-1.501  0.211 -0.558  1.085 -0.186  0.015]
+ [-1.076  0.642 -0.18   0.62   0.811  0.778]
+ [-0.237 -1.892 -1.172  0.836  1.009  1.293]
+ [-0.549 -0.982  0.915  0.873  0.022 -0.004]
+ [-1.349 -0.208  1.327 -0.916 -0.47  -0.149]]
+
+Shape: (6, 6)
+Size: 36
+Data type: float64
+
+Index of maximum value: (np.int64(0), np.int64(0))
+Maximum value: 1.551339111253063
+Index of minimum value: (np.int64(0), np.int64(4))
+Minimum value: -2.0043294001721854
+
+Top-left 3x3 submatrix:
+[[ 1.551  0.079  0.174]
+ [-1.501  0.211 -0.558]
+ [-1.076  0.642 -0.18 ]]
+
+Modified matrix after replacing negative numbers with absolute values:
+[[1.551 0.079 0.174 0.072 2.004 0.145]
+ [1.501 0.211 0.558 1.085 0.186 0.015]
+ [1.076 0.642 0.18  0.62  0.811 0.778]
+ [0.237 1.892 1.172 0.836 1.009 1.293]
+ [0.549 0.982 0.915 0.873 0.022 0.004]
+ [1.349 0.208 1.327 0.916 0.47  0.149]]
+
+Mean of modified matrix: 0.7192756337826339</pre>
+              </section>
+            </article>
+            
+            <article class="question">
+              <div class="question-heading">
+                <span class="question-mark">#</span>
+                <h2>Q10. Mini Project - Student Performance Analysis</h2>
+              </div>
+              <section class="answer-block">
+                <h3>Answer Code</h3>
+                <pre>&quot;&quot;&quot;Q10. Mini Project - Student Performance Analysis.&quot;&quot;&quot;
+
+import numpy as np
+
+
+np.random.seed(14)
+
+# Generate marks for 10 students and 5 subjects.
+marks = np.random.randint(30, 101, size=(10, 5))
+
+print(&quot;Student Marks Array (10 students x 5 subjects):&quot;)
+print(marks)
+
+# Calculate total and average marks for each student.
+total_marks = marks.sum(axis=1)
+average_marks = marks.mean(axis=1)
+
+print(&quot;\nTotal marks of each student:&quot;)
+print(total_marks)
+print(&quot;\nAverage marks of each student:&quot;)
+print(np.round(average_marks, 2))
+
+# Find students with highest and lowest total marks.
+highest_student = np.argmax(total_marks)
+lowest_student = np.argmin(total_marks)
+
+print(&quot;\nStudent with highest total marks:&quot;, highest_student + 1)
+print(&quot;Highest total marks:&quot;, total_marks[highest_student])
+print(&quot;Student with lowest total marks:&quot;, lowest_student + 1)
+print(&quot;Lowest total marks:&quot;, total_marks[lowest_student])
+
+# Calculate overall class statistics.
+print(&quot;\nOverall class mean:&quot;, marks.mean())
+print(&quot;Overall class standard deviation:&quot;, marks.std())
+
+# Reshape marks to demonstrate another view of the same data.
+reshaped_marks = marks.reshape(5, 10)
+print(&quot;\nReshaped marks array (5 x 10):&quot;)
+print(reshaped_marks)
+
+# Extract marks of the top 3 students based on total marks.
+top_3_indices = np.argsort(total_marks)[-3:][::-1]
+top_3_marks = marks[top_3_indices]
+
+print(&quot;\nTop 3 student numbers:&quot;, top_3_indices + 1)
+print(&quot;Marks of top 3 students:&quot;)
+print(top_3_marks)</pre>
+              </section>
+              <section class="output-block">
+                <h3>Output</h3>
+                <pre>Student Marks Array (10 students x 5 subjects):
+[[42 52 58 40 91]
+ [56 55 62 34 40]
+ [40 30 35 67 71]
+ [97 98 75 47 30]
+ [61 39 89 57 73]
+ [31 93 40 75 60]
+ [49 95 87 43 86]
+ [71 51 43 97 91]
+ [87 90 39 34 80]
+ [46 82 31 41 33]]
+
+Total marks of each student:
+[283 247 243 347 319 299 360 353 330 233]
+
+Average marks of each student:
+[56.6 49.4 48.6 69.4 63.8 59.8 72.  70.6 66.  46.6]
+
+Student with highest total marks: 7
+Highest total marks: 360
+Student with lowest total marks: 10
+Lowest total marks: 233
+
+Overall class mean: 60.28
+Overall class standard deviation: 22.22884612389946
+
+Reshaped marks array (5 x 10):
+[[42 52 58 40 91 56 55 62 34 40]
+ [40 30 35 67 71 97 98 75 47 30]
+ [61 39 89 57 73 31 93 40 75 60]
+ [49 95 87 43 86 71 51 43 97 91]
+ [87 90 39 34 80 46 82 31 41 33]]
+
+Top 3 student numbers: [7 8 4]
+Marks of top 3 students:
+[[49 95 87 43 86]
+ [71 51 43 97 91]
+ [97 98 75 47 30]]</pre>
+              </section>
+            </article>
+            
+</body>
+</html>

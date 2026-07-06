@@ -1,0 +1,745 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R 24 0 R 26 0 R 28 0 R 30 0 R] /Count 13 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+5 0 obj
+<< /Length 3108 >>
+stream
+0.965 0.975 0.990 rg 0.00 0.00 595.00 842.00 re f
+1.000 1.000 1.000 rg 42.00 56.00 511.00 720.00 re f
+0.845 0.880 0.922 RG 1.00 w 42.00 56.00 511.00 720.00 re S
+0.095 0.138 0.240 rg 42.00 684.00 170.00 92.00 re f
+0.140 0.450 0.420 rg 212.00 684.00 160.00 92.00 re f
+0.850 0.600 0.170 rg 372.00 684.00 105.00 92.00 re f
+0.715 0.210 0.360 rg 477.00 684.00 76.00 92.00 re f
+0.850 0.600 0.170 rg 42.00 676.00 511.00 8.00 re f
+0.715 0.210 0.360 rg 462.00 676.00 91.00 8.00 re f
+BT 0.140 0.450 0.420 rg /F1 10 Tf 72 632.00 Td (AIML ASSIGNMENT SUBMISSION) Tj ET
+BT 0.095 0.138 0.240 rg /F1 30 Tf 72 590.00 Td (Assignment 14 NumPy) Tj ET
+1.000 0.972 0.900 rg 72.00 493.00 450.00 84.00 re f
+0.925 0.970 0.955 rg 72.00 493.00 150.00 84.00 re f
+0.850 0.600 0.170 rg 510.00 508.00 8.00 54.00 re f
+0.890 0.790 0.610 RG 0.90 w 72.00 493.00 450.00 84.00 re S
+BT 0.715 0.210 0.360 rg /F1 9 Tf 94 550.00 Td (SUBMITTED BY) Tj ET
+BT 0.095 0.138 0.240 rg /F1 21 Tf 94 524.00 Td (Vaishnavi Dnyanoba Surnar) Tj ET
+BT 0.250 0.315 0.420 rg /F1 9 Tf 94 505.00 Td (AI/ML | Zeal College Of Polytechnic Pune) Tj ET
+0.918 0.945 1.000 rg 72.00 390.00 132.00 34.00 re f
+1.000 1.000 1.000 rg 204.00 390.00 318.00 34.00 re f
+0.845 0.880 0.922 RG 0.80 w 72.00 390.00 450.00 34.00 re S
+0.845 0.880 0.922 RG 0.80 w 204.00 390.00 m 204.00 424.00 l S
+BT 0.095 0.138 0.240 rg /F1 10 Tf 84 402.00 Td (Project) Tj ET
+BT 0.095 0.138 0.240 rg /F1 10 Tf 218 402.00 Td (Assignment 14 NumPy) Tj ET
+0.914 0.972 0.960 rg 72.00 356.00 132.00 34.00 re f
+1.000 1.000 1.000 rg 204.00 356.00 318.00 34.00 re f
+0.845 0.880 0.922 RG 0.80 w 72.00 356.00 450.00 34.00 re S
+0.845 0.880 0.922 RG 0.80 w 204.00 356.00 m 204.00 390.00 l S
+BT 0.140 0.450 0.420 rg /F1 10 Tf 84 368.00 Td (GitHub Link) Tj ET
+BT 0.030 0.300 0.760 rg /F1 10 Tf 218 368.00 Td (https://github.com/vaishnavisurnar/assignment14_numpy) Tj ET
+0.972 0.929 0.952 rg 72.00 322.00 132.00 34.00 re f
+1.000 1.000 1.000 rg 204.00 322.00 318.00 34.00 re f
+0.845 0.880 0.922 RG 0.80 w 72.00 322.00 450.00 34.00 re S
+0.845 0.880 0.922 RG 0.80 w 204.00 322.00 m 204.00 356.00 l S
+BT 0.715 0.210 0.360 rg /F1 10 Tf 84 334.00 Td (Domain) Tj ET
+BT 0.095 0.138 0.240 rg /F1 10 Tf 218 334.00 Td (AI/ML) Tj ET
+0.930 0.955 0.965 rg 72.00 288.00 132.00 34.00 re f
+1.000 1.000 1.000 rg 204.00 288.00 318.00 34.00 re f
+0.845 0.880 0.922 RG 0.80 w 72.00 288.00 450.00 34.00 re S
+0.845 0.880 0.922 RG 0.80 w 204.00 288.00 m 204.00 322.00 l S
+BT 0.195 0.330 0.530 rg /F1 10 Tf 84 300.00 Td (College Name) Tj ET
+BT 0.095 0.138 0.240 rg /F1 10 Tf 218 300.00 Td (Zeal College Of Polytechnic Pune) Tj ET
+0.095 0.138 0.240 rg 72.00 155.00 450.00 70.00 re f
+BT 0.660 0.840 0.815 rg /F1 8 Tf 90 196.00 Td (SESSION) Tj ET
+BT 1.000 1.000 1.000 rg /F1 16 Tf 90 176.00 Td (14) Tj ET
+0.210 0.275 0.395 rg 222.00 155.00 1.00 70.00 re f
+BT 0.660 0.840 0.815 rg /F1 8 Tf 240 196.00 Td (TOPIC) Tj ET
+BT 1.000 1.000 1.000 rg /F1 16 Tf 240 176.00 Td (NumPy) Tj ET
+0.210 0.275 0.395 rg 372.00 155.00 1.00 70.00 re f
+BT 0.660 0.840 0.815 rg /F1 8 Tf 390 196.00 Td (QUESTIONS) Tj ET
+BT 1.000 1.000 1.000 rg /F1 16 Tf 390 176.00 Td (10) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 2388 >>
+stream
+0.965 0.975 0.990 rg 0.00 0.00 595.00 842.00 re f
+0.095 0.138 0.240 rg 34.00 782.00 527.00 28.00 re f
+0.850 0.600 0.170 rg 34.00 778.00 527.00 4.00 re f
+BT 1.000 1.000 1.000 rg /F1 13 Tf 48 791.00 Td (Q1. Array Properties) Tj ET
+0.095 0.138 0.240 rg 42.00 742.00 511.00 24.00 re f
+BT 1.000 1.000 1.000 rg /F1 9 Tf 54 750.00 Td (ANSWER CODE) Tj ET
+0.972 0.980 0.992 rg 42.00 62.00 511.00 680.00 re f
+0.845 0.880 0.922 RG 0.80 w 42.00 62.00 511.00 680.00 re S
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 734.00 Td ("""Q1. Array properties.""") Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 721.80 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 709.60 Td (import numpy as np) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 697.40 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 685.20 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 673.00 Td (np.random.seed\(14\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 660.80 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 648.60 Td (arr = np.random.randint\(10, 101, size=\(5, 6\)\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 636.40 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 624.20 Td (print\("2D Array:"\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 612.00 Td (print\(arr\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 599.80 Td (print\("\\nShape of the array:", arr.shape\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 587.60 Td (print\("Total number of elements:", arr.size\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 575.40 Td (print\("Data type:", arr.dtype\)) Tj ET
+0.140 0.450 0.420 rg 42.00 545.20 511.00 24.00 re f
+BT 1.000 1.000 1.000 rg /F1 9 Tf 54 553.20 Td (OUTPUT) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 537.20 Td (2D Array:) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 525.00 Td ([[98 22 32 81 38 20]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 512.80 Td ( [90 71 36 35 97 42]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 500.60 Td ( [14 87 20 20 10 96]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 488.40 Td ( [94 15 47 51 77 89]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 476.20 Td ( [78 87 55 27 10 41]]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 464.00 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 451.80 Td (Shape of the array: \(5, 6\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 439.60 Td (Total number of elements: 30) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 427.40 Td (Data type: int32) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 2848 >>
+stream
+0.965 0.975 0.990 rg 0.00 0.00 595.00 842.00 re f
+0.095 0.138 0.240 rg 34.00 782.00 527.00 28.00 re f
+0.850 0.600 0.170 rg 34.00 778.00 527.00 4.00 re f
+BT 1.000 1.000 1.000 rg /F1 13 Tf 48 791.00 Td (Q2. Statistical Methods - Basic) Tj ET
+0.095 0.138 0.240 rg 42.00 742.00 511.00 24.00 re f
+BT 1.000 1.000 1.000 rg /F1 9 Tf 54 750.00 Td (ANSWER CODE) Tj ET
+0.972 0.980 0.992 rg 42.00 62.00 511.00 680.00 re f
+0.845 0.880 0.922 RG 0.80 w 42.00 62.00 511.00 680.00 re S
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 734.00 Td ("""Q2. Basic statistical methods.""") Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 721.80 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 709.60 Td (import numpy as np) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 697.40 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 685.20 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 673.00 Td (np.random.seed\(14\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 660.80 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 648.60 Td (arr = np.random.randint\(1, 51, size=20\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 636.40 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 624.20 Td (print\("1D Array:"\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 612.00 Td (print\(arr\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 599.80 Td (print\("\\nMinimum value:", arr.min\(\)\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 587.60 Td (print\("Index of minimum value:", arr.argmin\(\)\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 575.40 Td (print\("Maximum value:", arr.max\(\)\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 563.20 Td (print\("Index of maximum value:", arr.argmax\(\)\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 551.00 Td (print\("Sum of all elements:", arr.sum\(\)\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 538.80 Td (print\("Mean:", arr.mean\(\)\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 526.60 Td (print\("Standard Deviation:", arr.std\(\)\)) Tj ET
+0.140 0.450 0.420 rg 42.00 496.40 511.00 24.00 re f
+BT 1.000 1.000 1.000 rg /F1 9 Tf 54 504.40 Td (OUTPUT) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 488.40 Td (1D Array:) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 476.20 Td ([44 25 13 23  8 39 43 29 11 17 41 46 27 26 24 44 33  5 14 11]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 464.00 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 451.80 Td (Minimum value: 5) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 439.60 Td (Index of minimum value: 17) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 427.40 Td (Maximum value: 46) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 415.20 Td (Index of maximum value: 11) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 403.00 Td (Sum of all elements: 523) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 390.80 Td (Mean: 26.15) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 378.60 Td (Standard Deviation: 13.062446172137896) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 3156 >>
+stream
+0.965 0.975 0.990 rg 0.00 0.00 595.00 842.00 re f
+0.095 0.138 0.240 rg 34.00 782.00 527.00 28.00 re f
+0.850 0.600 0.170 rg 34.00 778.00 527.00 4.00 re f
+BT 1.000 1.000 1.000 rg /F1 13 Tf 48 791.00 Td (Q3. Statistical Methods on 2D Array) Tj ET
+0.095 0.138 0.240 rg 42.00 742.00 511.00 24.00 re f
+BT 1.000 1.000 1.000 rg /F1 9 Tf 54 750.00 Td (ANSWER CODE) Tj ET
+0.972 0.980 0.992 rg 42.00 62.00 511.00 680.00 re f
+0.845 0.880 0.922 RG 0.80 w 42.00 62.00 511.00 680.00 re S
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 734.00 Td ("""Q3. Statistical methods on a 2D array.""") Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 721.80 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 709.60 Td (import numpy as np) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 697.40 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 685.20 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 673.00 Td (np.random.seed\(14\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 660.80 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 648.60 Td (matrix = np.random.randint\(20, 81, size=\(4, 5\)\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 636.40 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 624.20 Td (print\("4x5 Matrix:"\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 612.00 Td (print\(matrix\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 599.80 Td (print\("\\nMinimum value:", matrix.min\(\)\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 587.60 Td (print\("Maximum value:", matrix.max\(\)\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 575.40 Td (print\("Sum of all elements:", matrix.sum\(\)\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 563.20 Td (print\("Mean:", matrix.mean\(\)\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 551.00 Td (print\("Standard Deviation:", matrix.std\(\)\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 538.80 Td (print\("\\nSum of each row:", matrix.sum\(axis=1\)\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 526.60 Td (print\("Sum of each column:", matrix.sum\(axis=0\)\)) Tj ET
+0.140 0.450 0.420 rg 42.00 496.40 511.00 24.00 re f
+BT 1.000 1.000 1.000 rg /F1 9 Tf 54 504.40 Td (OUTPUT) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 488.40 Td (4x5 Matrix:) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 476.20 Td ([[63 44 32 42 27]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 464.00 Td ( [77 58 62 48 30]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 451.80 Td ( [36 60 65 46 45]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 439.60 Td ( [43 74 63 52 75]]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 427.40 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 415.20 Td (Minimum value: 27) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 403.00 Td (Maximum value: 77) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 390.80 Td (Sum of all elements: 1042) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 378.60 Td (Mean: 52.1) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 366.40 Td (Standard Deviation: 14.764484413619055) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 354.20 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 342.00 Td (Sum of each row: [208 275 252 307]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 329.80 Td (Sum of each column: [219 236 222 188 177]) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 4495 >>
+stream
+0.965 0.975 0.990 rg 0.00 0.00 595.00 842.00 re f
+0.095 0.138 0.240 rg 34.00 782.00 527.00 28.00 re f
+0.850 0.600 0.170 rg 34.00 778.00 527.00 4.00 re f
+BT 1.000 1.000 1.000 rg /F1 13 Tf 48 791.00 Td (Q4. Reshape) Tj ET
+0.095 0.138 0.240 rg 42.00 742.00 511.00 24.00 re f
+BT 1.000 1.000 1.000 rg /F1 9 Tf 54 750.00 Td (ANSWER CODE) Tj ET
+0.972 0.980 0.992 rg 42.00 62.00 511.00 680.00 re f
+0.845 0.880 0.922 RG 0.80 w 42.00 62.00 511.00 680.00 re S
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 734.00 Td ("""Q4. Reshape arrays.""") Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 721.80 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 709.60 Td (import numpy as np) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 697.40 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 685.20 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 673.00 Td (arr = np.arange\(1, 25\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 660.80 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 648.60 Td (reshape_4x6 = arr.reshape\(4, 6\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 636.40 Td (reshape_3x8 = arr.reshape\(3, 8\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 624.20 Td (reshape_2x3x4 = arr.reshape\(2, 3, 4\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 612.00 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 599.80 Td (print\("Original 1D Array:"\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 587.60 Td (print\(arr\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 575.40 Td (print\("Shape:", arr.shape\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 563.20 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 551.00 Td (print\("\\nReshaped into 4x6:"\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 538.80 Td (print\(reshape_4x6\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 526.60 Td (print\("Shape:", reshape_4x6.shape\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 514.40 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 502.20 Td (print\("\\nReshaped into 3x8:"\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 490.00 Td (print\(reshape_3x8\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 477.80 Td (print\("Shape:", reshape_3x8.shape\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 465.60 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 453.40 Td (print\("\\nReshaped into 2x3x4:"\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 441.20 Td (print\(reshape_2x3x4\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 429.00 Td (print\("Shape:", reshape_2x3x4.shape\)) Tj ET
+0.140 0.450 0.420 rg 42.00 398.80 511.00 24.00 re f
+BT 1.000 1.000 1.000 rg /F1 9 Tf 54 406.80 Td (OUTPUT) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 390.80 Td (Original 1D Array:) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 378.60 Td ([ 1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 366.40 Td (Shape: \(24,\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 354.20 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 342.00 Td (Reshaped into 4x6:) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 329.80 Td ([[ 1  2  3  4  5  6]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 317.60 Td ( [ 7  8  9 10 11 12]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 305.40 Td ( [13 14 15 16 17 18]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 293.20 Td ( [19 20 21 22 23 24]]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 281.00 Td (Shape: \(4, 6\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 268.80 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 256.60 Td (Reshaped into 3x8:) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 244.40 Td ([[ 1  2  3  4  5  6  7  8]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 232.20 Td ( [ 9 10 11 12 13 14 15 16]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 220.00 Td ( [17 18 19 20 21 22 23 24]]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 207.80 Td (Shape: \(3, 8\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 195.60 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 183.40 Td (Reshaped into 2x3x4:) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 171.20 Td ([[[ 1  2  3  4]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 159.00 Td (  [ 5  6  7  8]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 146.80 Td (  [ 9 10 11 12]]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 134.60 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 122.40 Td ( [[13 14 15 16]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 110.20 Td (  [17 18 19 20]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 98.00 Td (  [21 22 23 24]]]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 85.80 Td (Shape: \(2, 3, 4\)) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Length 3902 >>
+stream
+0.965 0.975 0.990 rg 0.00 0.00 595.00 842.00 re f
+0.095 0.138 0.240 rg 34.00 782.00 527.00 28.00 re f
+0.850 0.600 0.170 rg 34.00 778.00 527.00 4.00 re f
+BT 1.000 1.000 1.000 rg /F1 13 Tf 48 791.00 Td (Q5. NumPy Indexing - 1D and 2D) Tj ET
+0.095 0.138 0.240 rg 42.00 742.00 511.00 24.00 re f
+BT 1.000 1.000 1.000 rg /F1 9 Tf 54 750.00 Td (ANSWER CODE) Tj ET
+0.972 0.980 0.992 rg 42.00 62.00 511.00 680.00 re f
+0.845 0.880 0.922 RG 0.80 w 42.00 62.00 511.00 680.00 re S
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 734.00 Td ("""Q5. NumPy indexing in 1D and 2D arrays.""") Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 721.80 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 709.60 Td (import numpy as np) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 697.40 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 685.20 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 673.00 Td (arr = np.array\() Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 660.80 Td (    [) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 648.60 Td (        [10, 20, 30, 40],) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 636.40 Td (        [50, 60, 70, 80],) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 624.20 Td (        [90, 100, 110, 120],) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 612.00 Td (    ]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 599.80 Td (\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 587.60 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 575.40 Td (first_row = arr[0, :]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 563.20 Td (last_column = arr[:, -1]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 551.00 Td (center_submatrix = arr[:2, 1:3]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 538.80 Td (even_numbers = arr[arr % 2 == 0]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 526.60 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 514.40 Td (print\("Array:"\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 502.20 Td (print\(arr\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 490.00 Td (print\("\\nFirst row:"\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 477.80 Td (print\(first_row\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 465.60 Td (print\("\\nLast column:"\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 453.40 Td (print\(last_column\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 441.20 Td (print\("\\nCenter 2x2 submatrix:"\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 429.00 Td (print\(center_submatrix\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 416.80 Td (print\("\\nEven numbers using boolean indexing:"\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 404.60 Td (print\(even_numbers\)) Tj ET
+0.140 0.450 0.420 rg 42.00 374.40 511.00 24.00 re f
+BT 1.000 1.000 1.000 rg /F1 9 Tf 54 382.40 Td (OUTPUT) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 366.40 Td (Array:) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 354.20 Td ([[ 10  20  30  40]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 342.00 Td ( [ 50  60  70  80]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 329.80 Td ( [ 90 100 110 120]]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 317.60 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 305.40 Td (First row:) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 293.20 Td ([10 20 30 40]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 281.00 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 268.80 Td (Last column:) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 256.60 Td ([ 40  80 120]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 244.40 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 232.20 Td (Center 2x2 submatrix:) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 220.00 Td ([[20 30]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 207.80 Td ( [60 70]]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 195.60 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 183.40 Td (Even numbers using boolean indexing:) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 171.20 Td ([ 10  20  30  40  50  60  70  80  90 100 110 120]) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 15 0 R >>
+endobj
+17 0 obj
+<< /Length 3653 >>
+stream
+0.965 0.975 0.990 rg 0.00 0.00 595.00 842.00 re f
+0.095 0.138 0.240 rg 34.00 782.00 527.00 28.00 re f
+0.850 0.600 0.170 rg 34.00 778.00 527.00 4.00 re f
+BT 1.000 1.000 1.000 rg /F1 13 Tf 48 791.00 Td (Q6. Advanced Indexing) Tj ET
+0.095 0.138 0.240 rg 42.00 742.00 511.00 24.00 re f
+BT 1.000 1.000 1.000 rg /F1 9 Tf 54 750.00 Td (ANSWER CODE) Tj ET
+0.972 0.980 0.992 rg 42.00 62.00 511.00 680.00 re f
+0.845 0.880 0.922 RG 0.80 w 42.00 62.00 511.00 680.00 re S
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 734.00 Td ("""Q6. Advanced indexing.""") Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 721.80 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 709.60 Td (import numpy as np) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 697.40 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 685.20 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 673.00 Td (np.random.seed\(14\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 660.80 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 648.60 Td (matrix = np.random.randint\(1, 101, size=\(5, 5\)\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 636.40 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 624.20 Td (print\("Original 5x5 Matrix:"\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 612.00 Td (print\(matrix\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 599.80 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 587.60 Td (print\("\\nDiagonal elements:"\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 575.40 Td (print\(np.diag\(matrix\)\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 563.20 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 551.00 Td (print\("\\nElements greater than 50:"\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 538.80 Td (print\(matrix[matrix > 50]\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 526.60 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 514.40 Td (matrix[matrix < 30] = 0) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 502.20 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 490.00 Td (print\("\\nModified array after replacing elements less than 30 with 0:"\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 477.80 Td (print\(matrix\)) Tj ET
+0.140 0.450 0.420 rg 42.00 447.60 511.00 24.00 re f
+BT 1.000 1.000 1.000 rg /F1 9 Tf 54 455.60 Td (OUTPUT) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 439.60 Td (Original 5x5 Matrix:) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 427.40 Td ([[89 13 23 72 29]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 415.20 Td ( [11 81 62 27 26]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 403.00 Td ( [88 33  5 78 11]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 390.80 Td ( [11  1 87 85  6]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 378.60 Td ( [38 42 68 80 69]]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 366.40 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 354.20 Td (Diagonal elements:) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 342.00 Td ([89 81  5 85 69]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 329.80 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 317.60 Td (Elements greater than 50:) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 305.40 Td ([89 72 81 62 88 78 87 85 68 80 69]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 293.20 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 281.00 Td (Modified array after replacing elements less than 30 with 0:) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 268.80 Td ([[89  0  0 72  0]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 256.60 Td ( [ 0 81 62  0  0]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 244.40 Td ( [88 33  0 78  0]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 232.20 Td ( [ 0  0 87 85  0]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 220.00 Td ( [38 42 68 80 69]]) Tj ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 17 0 R >>
+endobj
+19 0 obj
+<< /Length 2574 >>
+stream
+0.965 0.975 0.990 rg 0.00 0.00 595.00 842.00 re f
+0.095 0.138 0.240 rg 34.00 782.00 527.00 28.00 re f
+0.850 0.600 0.170 rg 34.00 778.00 527.00 4.00 re f
+BT 1.000 1.000 1.000 rg /F1 13 Tf 48 791.00 Td (Q7. Arithmetic Operations) Tj ET
+0.095 0.138 0.240 rg 42.00 742.00 511.00 24.00 re f
+BT 1.000 1.000 1.000 rg /F1 9 Tf 54 750.00 Td (ANSWER CODE) Tj ET
+0.972 0.980 0.992 rg 42.00 62.00 511.00 680.00 re f
+0.845 0.880 0.922 RG 0.80 w 42.00 62.00 511.00 680.00 re S
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 734.00 Td ("""Q7. Arithmetic operations.""") Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 721.80 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 709.60 Td (import numpy as np) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 697.40 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 685.20 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 673.00 Td (a = np.array\([10, 20, 30, 40]\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 660.80 Td (b = np.array\([1, 2, 3, 4]\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 648.60 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 636.40 Td (print\("Array a:", a\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 624.20 Td (print\("Array b:", b\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 612.00 Td (print\("\\nAddition:", a + b\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 599.80 Td (print\("Subtraction:", a - b\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 587.60 Td (print\("Multiplication:", a * b\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 575.40 Td (print\("Division:", a / b\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 563.20 Td (print\("Element-wise power:", a**b\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 551.00 Td (print\("Modulo operation:", a % b\)) Tj ET
+0.140 0.450 0.420 rg 42.00 520.80 511.00 24.00 re f
+BT 1.000 1.000 1.000 rg /F1 9 Tf 54 528.80 Td (OUTPUT) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 512.80 Td (Array a: [10 20 30 40]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 500.60 Td (Array b: [1 2 3 4]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 488.40 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 476.20 Td (Addition: [11 22 33 44]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 464.00 Td (Subtraction: [ 9 18 27 36]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 451.80 Td (Multiplication: [ 10  40  90 160]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 439.60 Td (Division: [10. 10. 10. 10.]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 427.40 Td (Element-wise power: [     10     400   27000 2560000]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 415.20 Td (Modulo operation: [0 0 0 0]) Tj ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 19 0 R >>
+endobj
+21 0 obj
+<< /Length 3665 >>
+stream
+0.965 0.975 0.990 rg 0.00 0.00 595.00 842.00 re f
+0.095 0.138 0.240 rg 34.00 782.00 527.00 28.00 re f
+0.850 0.600 0.170 rg 34.00 778.00 527.00 4.00 re f
+BT 1.000 1.000 1.000 rg /F1 13 Tf 48 791.00 Td (Q8. Matrix Multiplication) Tj ET
+0.095 0.138 0.240 rg 42.00 742.00 511.00 24.00 re f
+BT 1.000 1.000 1.000 rg /F1 9 Tf 54 750.00 Td (ANSWER CODE) Tj ET
+0.972 0.980 0.992 rg 42.00 62.00 511.00 680.00 re f
+0.845 0.880 0.922 RG 0.80 w 42.00 62.00 511.00 680.00 re S
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 734.00 Td ("""Q8. Matrix multiplication.""") Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 721.80 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 709.60 Td (import numpy as np) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 697.40 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 685.20 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 673.00 Td (A = np.array\([[1, 2, 3], [4, 5, 6], [7, 8, 9]]\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 660.80 Td (B = np.array\([[9, 8, 7], [6, 5, 4], [3, 2, 1]]\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 648.60 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 636.40 Td (element_wise = A * B) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 624.20 Td (matrix_product = A @ B) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 612.00 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 599.80 Td (print\("Matrix A:"\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 587.60 Td (print\(A\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 575.40 Td (print\("\\nMatrix B:"\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 563.20 Td (print\(B\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 551.00 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 538.80 Td (# Element-wise multiplication multiplies values at matching positions.) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 526.60 Td (print\("\\nElement-wise multiplication:"\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 514.40 Td (print\(element_wise\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 502.20 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 490.00 Td (# Matrix multiplication uses row-by-column dot products.) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 477.80 Td (print\("\\nMatrix multiplication:"\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 465.60 Td (print\(matrix_product\)) Tj ET
+0.140 0.450 0.420 rg 42.00 435.40 511.00 24.00 re f
+BT 1.000 1.000 1.000 rg /F1 9 Tf 54 443.40 Td (OUTPUT) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 427.40 Td (Matrix A:) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 415.20 Td ([[1 2 3]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 403.00 Td ( [4 5 6]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 390.80 Td ( [7 8 9]]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 378.60 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 366.40 Td (Matrix B:) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 354.20 Td ([[9 8 7]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 342.00 Td ( [6 5 4]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 329.80 Td ( [3 2 1]]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 317.60 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 305.40 Td (Element-wise multiplication:) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 293.20 Td ([[ 9 16 21]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 281.00 Td ( [24 25 24]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 268.80 Td ( [21 16  9]]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 256.60 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 244.40 Td (Matrix multiplication:) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 232.20 Td ([[ 30  24  18]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 220.00 Td ( [ 84  69  54]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 207.80 Td ( [138 114  90]]) Tj ET
+endstream
+endobj
+22 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 21 0 R >>
+endobj
+23 0 obj
+<< /Length 5304 >>
+stream
+0.965 0.975 0.990 rg 0.00 0.00 595.00 842.00 re f
+0.095 0.138 0.240 rg 34.00 782.00 527.00 28.00 re f
+0.850 0.600 0.170 rg 34.00 778.00 527.00 4.00 re f
+BT 1.000 1.000 1.000 rg /F1 13 Tf 48 791.00 Td (Q9. Combined - Properties + Operations + Indexing) Tj ET
+0.095 0.138 0.240 rg 42.00 742.00 511.00 24.00 re f
+BT 1.000 1.000 1.000 rg /F1 9 Tf 54 750.00 Td (ANSWER CODE) Tj ET
+0.972 0.980 0.992 rg 42.00 62.00 511.00 680.00 re f
+0.845 0.880 0.922 RG 0.80 w 42.00 62.00 511.00 680.00 re S
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 734.00 Td ("""Q9. Combined properties, operations, and indexing.""") Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 721.80 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 709.60 Td (import numpy as np) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 697.40 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 685.20 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 673.00 Td (np.random.seed\(14\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 660.80 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 648.60 Td (matrix = np.random.randn\(6, 6\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 636.40 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 624.20 Td (print\("Original 6x6 Matrix:"\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 612.00 Td (print\(np.round\(matrix, 3\)\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 599.80 Td (print\("\\nShape:", matrix.shape\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 587.60 Td (print\("Size:", matrix.size\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 575.40 Td (print\("Data type:", matrix.dtype\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 563.20 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 551.00 Td (max_index = np.unravel_index\(np.argmax\(matrix\), matrix.shape\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 538.80 Td (min_index = np.unravel_index\(np.argmin\(matrix\), matrix.shape\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 526.60 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 514.40 Td (print\("\\nIndex of maximum value:", max_index\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 502.20 Td (print\("Maximum value:", matrix[max_index]\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 490.00 Td (print\("Index of minimum value:", min_index\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 477.80 Td (print\("Minimum value:", matrix[min_index]\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 465.60 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 453.40 Td (top_left = matrix[:3, :3]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 441.20 Td (print\("\\nTop-left 3x3 submatrix:"\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 429.00 Td (print\(np.round\(top_left, 3\)\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 416.80 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 404.60 Td (matrix[matrix < 0] = np.abs\(matrix[matrix < 0]\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 392.40 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 380.20 Td (print\("\\nModified matrix after replacing negative numbers with absolute values:"\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 368.00 Td (print\(np.round\(matrix, 3\)\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 355.80 Td (print\("\\nMean of modified matrix:", matrix.mean\(\)\)) Tj ET
+0.140 0.450 0.420 rg 42.00 325.60 511.00 24.00 re f
+BT 1.000 1.000 1.000 rg /F1 9 Tf 54 333.60 Td (OUTPUT) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 317.60 Td (Original 6x6 Matrix:) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 305.40 Td ([[ 1.551  0.079  0.174 -0.072 -2.004  0.145]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 293.20 Td ( [-1.501  0.211 -0.558  1.085 -0.186  0.015]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 281.00 Td ( [-1.076  0.642 -0.18   0.62   0.811  0.778]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 268.80 Td ( [-0.237 -1.892 -1.172  0.836  1.009  1.293]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 256.60 Td ( [-0.549 -0.982  0.915  0.873  0.022 -0.004]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 244.40 Td ( [-1.349 -0.208  1.327 -0.916 -0.47  -0.149]]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 232.20 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 220.00 Td (Shape: \(6, 6\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 207.80 Td (Size: 36) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 195.60 Td (Data type: float64) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 183.40 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 171.20 Td (Index of maximum value: \(np.int64\(0\), np.int64\(0\)\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 159.00 Td (Maximum value: 1.551339111253063) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 146.80 Td (Index of minimum value: \(np.int64\(0\), np.int64\(4\)\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 134.60 Td (Minimum value: -2.0043294001721854) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 122.40 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 110.20 Td (Top-left 3x3 submatrix:) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 98.00 Td ([[ 1.551  0.079  0.174]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 85.80 Td ( [-1.501  0.211 -0.558]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 73.60 Td ( [-1.076  0.642 -0.18 ]]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 61.40 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 49.20 Td (Modified matrix after replacing negative numbers with absolute values:) Tj ET
+endstream
+endobj
+24 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 23 0 R >>
+endobj
+25 0 obj
+<< /Length 777 >>
+stream
+0.965 0.975 0.990 rg 0.00 0.00 595.00 842.00 re f
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 780.00 Td ([[1.551 0.079 0.174 0.072 2.004 0.145]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 767.80 Td ( [1.501 0.211 0.558 1.085 0.186 0.015]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 755.60 Td ( [1.076 0.642 0.18  0.62  0.811 0.778]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 743.40 Td ( [0.237 1.892 1.172 0.836 1.009 1.293]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 731.20 Td ( [0.549 0.982 0.915 0.873 0.022 0.004]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 719.00 Td ( [1.349 0.208 1.327 0.916 0.47  0.149]]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 706.80 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 694.60 Td (Mean of modified matrix: 0.7192756337826339) Tj ET
+endstream
+endobj
+26 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 25 0 R >>
+endobj
+27 0 obj
+<< /Length 5383 >>
+stream
+0.965 0.975 0.990 rg 0.00 0.00 595.00 842.00 re f
+0.095 0.138 0.240 rg 34.00 782.00 527.00 28.00 re f
+0.850 0.600 0.170 rg 34.00 778.00 527.00 4.00 re f
+BT 1.000 1.000 1.000 rg /F1 13 Tf 48 791.00 Td (Q10. Mini Project - Student Performance Analysis) Tj ET
+0.095 0.138 0.240 rg 42.00 742.00 511.00 24.00 re f
+BT 1.000 1.000 1.000 rg /F1 9 Tf 54 750.00 Td (ANSWER CODE) Tj ET
+0.972 0.980 0.992 rg 42.00 62.00 511.00 680.00 re f
+0.845 0.880 0.922 RG 0.80 w 42.00 62.00 511.00 680.00 re S
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 734.00 Td ("""Q10. Mini Project - Student Performance Analysis.""") Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 721.80 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 709.60 Td (import numpy as np) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 697.40 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 685.20 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 673.00 Td (np.random.seed\(14\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 660.80 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 648.60 Td (# Generate marks for 10 students and 5 subjects.) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 636.40 Td (marks = np.random.randint\(30, 101, size=\(10, 5\)\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 624.20 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 612.00 Td (print\("Student Marks Array \(10 students x 5 subjects\):"\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 599.80 Td (print\(marks\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 587.60 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 575.40 Td (# Calculate total and average marks for each student.) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 563.20 Td (total_marks = marks.sum\(axis=1\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 551.00 Td (average_marks = marks.mean\(axis=1\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 538.80 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 526.60 Td (print\("\\nTotal marks of each student:"\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 514.40 Td (print\(total_marks\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 502.20 Td (print\("\\nAverage marks of each student:"\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 490.00 Td (print\(np.round\(average_marks, 2\)\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 477.80 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 465.60 Td (# Find students with highest and lowest total marks.) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 453.40 Td (highest_student = np.argmax\(total_marks\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 441.20 Td (lowest_student = np.argmin\(total_marks\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 429.00 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 416.80 Td (print\("\\nStudent with highest total marks:", highest_student + 1\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 404.60 Td (print\("Highest total marks:", total_marks[highest_student]\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 392.40 Td (print\("Student with lowest total marks:", lowest_student + 1\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 380.20 Td (print\("Lowest total marks:", total_marks[lowest_student]\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 368.00 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 355.80 Td (# Calculate overall class statistics.) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 343.60 Td (print\("\\nOverall class mean:", marks.mean\(\)\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 331.40 Td (print\("Overall class standard deviation:", marks.std\(\)\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 319.20 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 307.00 Td (# Reshape marks to demonstrate another view of the same data.) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 294.80 Td (reshaped_marks = marks.reshape\(5, 10\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 282.60 Td (print\("\\nReshaped marks array \(5 x 10\):"\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 270.40 Td (print\(reshaped_marks\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 258.20 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 246.00 Td (# Extract marks of the top 3 students based on total marks.) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 233.80 Td (top_3_indices = np.argsort\(total_marks\)[-3:][::-1]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 221.60 Td (top_3_marks = marks[top_3_indices]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 209.40 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 197.20 Td (print\("\\nTop 3 student numbers:", top_3_indices + 1\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 185.00 Td (print\("Marks of top 3 students:"\)) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 172.80 Td (print\(top_3_marks\)) Tj ET
+0.140 0.450 0.420 rg 42.00 142.60 511.00 24.00 re f
+BT 1.000 1.000 1.000 rg /F1 9 Tf 54 150.60 Td (OUTPUT) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 134.60 Td (Student Marks Array \(10 students x 5 subjects\):) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 122.40 Td ([[42 52 58 40 91]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 110.20 Td ( [56 55 62 34 40]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 98.00 Td ( [40 30 35 67 71]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 85.80 Td ( [97 98 75 47 30]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 73.60 Td ( [61 39 89 57 73]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 61.40 Td ( [31 93 40 75 60]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 49.20 Td ( [49 95 87 43 86]) Tj ET
+endstream
+endobj
+28 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 27 0 R >>
+endobj
+29 0 obj
+<< /Length 2453 >>
+stream
+0.965 0.975 0.990 rg 0.00 0.00 595.00 842.00 re f
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 780.00 Td ( [71 51 43 97 91]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 767.80 Td ( [87 90 39 34 80]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 755.60 Td ( [46 82 31 41 33]]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 743.40 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 731.20 Td (Total marks of each student:) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 719.00 Td ([283 247 243 347 319 299 360 353 330 233]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 706.80 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 694.60 Td (Average marks of each student:) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 682.40 Td ([56.6 49.4 48.6 69.4 63.8 59.8 72.  70.6 66.  46.6]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 670.20 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 658.00 Td (Student with highest total marks: 7) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 645.80 Td (Highest total marks: 360) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 633.60 Td (Student with lowest total marks: 10) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 621.40 Td (Lowest total marks: 233) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 609.20 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 597.00 Td (Overall class mean: 60.28) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 584.80 Td (Overall class standard deviation: 22.22884612389946) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 572.60 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 560.40 Td (Reshaped marks array \(5 x 10\):) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 548.20 Td ([[42 52 58 40 91 56 55 62 34 40]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 536.00 Td ( [40 30 35 67 71 97 98 75 47 30]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 523.80 Td ( [61 39 89 57 73 31 93 40 75 60]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 511.60 Td ( [49 95 87 43 86 71 51 43 97 91]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 499.40 Td ( [87 90 39 34 80 46 82 31 41 33]]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 487.20 Td () Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 475.00 Td (Top 3 student numbers: [7 8 4]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 462.80 Td (Marks of top 3 students:) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 450.60 Td ([[49 95 87 43 86]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 438.40 Td ( [71 51 43 97 91]) Tj ET
+BT 0.070 0.090 0.125 rg /F2 8.2 Tf 54 426.20 Td ( [97 98 75 47 30]]) Tj ET
+endstream
+endobj
+30 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 29 0 R >>
+endobj
+xref
+0 31
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000199 00000 n 
+0000000269 00000 n 
+0000000337 00000 n 
+0000003497 00000 n 
+0000003633 00000 n 
+0000006073 00000 n 
+0000006209 00000 n 
+0000009109 00000 n 
+0000009246 00000 n 
+0000012455 00000 n 
+0000012593 00000 n 
+0000017141 00000 n 
+0000017279 00000 n 
+0000021234 00000 n 
+0000021372 00000 n 
+0000025078 00000 n 
+0000025216 00000 n 
+0000027843 00000 n 
+0000027981 00000 n 
+0000031699 00000 n 
+0000031837 00000 n 
+0000037194 00000 n 
+0000037332 00000 n 
+0000038161 00000 n 
+0000038299 00000 n 
+0000043735 00000 n 
+0000043873 00000 n 
+0000046379 00000 n 
+trailer
+<< /Size 31 /Root 1 0 R >>
+startxref
+46517
+%%EOF
